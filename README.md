@@ -19,7 +19,7 @@ Full-stack and AI developer in Valencia, Venezuela. I build web and mobile appli
 
 Since October 2025 I have been an AI analyst at a business group in the automotive sector. I build its internal platform for credit risk, cash flow and inventory, the AI assistants that query it under each person's permissions, and the machine learning models behind it. That code is private.
 
-Before that, and since 2020, I have taken more than 15 web projects from the first meeting to production.
+Since 2020 I have also taken more than 15 web projects from the first meeting to production.
 
 ## Tools
 
